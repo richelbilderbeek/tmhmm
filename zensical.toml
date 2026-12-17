@@ -19,8 +19,8 @@ nav = [
 variant = "classic"
 palette.primary = "orange"
 
-favicon = "r_written.svg"
-logo = "r_written.svg"
+favicon = "logo.svg"
+logo = "logo.svg"
 
 # https://zensical.org/docs/setup/language/
 language = "en"

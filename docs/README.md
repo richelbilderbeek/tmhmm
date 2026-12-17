@@ -1,5 +1,6 @@
 # tmhmm
 
+![tmhmm logo](logo.svg){ align=right width="139" }
 R package for [TMHMM](https://services.healthtech.dtu.dk/service.php?TMHMM-2.0)
 [1, 2],
 to predict transmembrane helices in proteins.

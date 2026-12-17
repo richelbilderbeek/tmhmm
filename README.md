@@ -1,5 +1,4 @@
-# tmhmm
-
+# tmhmm <img src="man/figures/logo.svg" align="right" height="139" alt="tmhmm logo" />
 Branch   |[![GitHub Actions logo](pics/GitHubActions.png)](https://github.com/richelbilderbeek/tmhmm/actions)     |[![Codecov logo](pics/Codecov.png)](https://www.codecov.io)
 ---------|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------
 `master` |![R-CMD-check](https://github.com/richelbilderbeek/tmhmm/workflows/R-CMD-check/badge.svg?branch=master) |[![codecov.io](https://codecov.io/github/richelbilderbeek/tmhmm/coverage.svg?branch=master)](https://codecov.io/github/richelbilderbeek/tmhmm/branch/master)
