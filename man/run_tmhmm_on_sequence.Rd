@@ -2,7 +2,7 @@
 % Please edit documentation in R/run_tmhmm_on_sequence.R
 \name{run_tmhmm_on_sequence}
 \alias{run_tmhmm_on_sequence}
-\title{Run TMHMM directy on a protein sequence}
+\title{Run TMHMM directly on a protein sequence}
 \usage{
 run_tmhmm_on_sequence(
   protein_sequence,
@@ -28,7 +28,7 @@ the topology. The topology is a character string
   \code{o} ('outside') and \code{O} ('outside')
 }
 \description{
-Run TMHMM directy on one protein sequence
+Run TMHMM directly on one protein sequence
 }
 \examples{
 if (is_tmhmm_installed()) {

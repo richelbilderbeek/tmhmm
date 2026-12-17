@@ -2,7 +2,7 @@
 % Please edit documentation in R/predict_topology_from_sequence.R
 \name{predict_topology_from_sequence}
 \alias{predict_topology_from_sequence}
-\title{Run TMHMM directy on a protein sequence}
+\title{Run TMHMM directly on a protein sequence}
 \usage{
 predict_topology_from_sequence(
   protein_sequence,
@@ -33,7 +33,7 @@ a topology sequence,
   for example \code{"iiiimmmmmoooo"}
 }
 \description{
-Run TMHMM directy on a protein sequence
+Run TMHMM directly on a protein sequence
 }
 \examples{
 if (is_tmhmm_installed()) {

@@ -1,6 +1,6 @@
-#' Run TMHMM directy on a protein sequence
+#' Run TMHMM directly on a protein sequence
 #'
-#' Run TMHMM directy on one protein sequence
+#' Run TMHMM directly on one protein sequence
 #' @inheritParams default_params_doc
 #' @param protein_sequence a protein sequence, with
 #'   the amino acids as capitals, for

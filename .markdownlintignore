@@ -1,0 +1,6 @@
+# Only the website (in the 'docs' folder) is checked
+site/**
+/CODE_OF_CONDUCT.md
+/CONTRIBUTING.md
+/NEWS.md
+/README.md

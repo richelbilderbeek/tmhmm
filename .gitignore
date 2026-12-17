@@ -4,3 +4,6 @@ inst/doc
 .Rproj.user
 jt_info.txt
 build-map_aa_to_topo-Desktop-Debug/
+
+site/
+wordlist.dic

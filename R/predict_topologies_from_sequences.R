@@ -1,4 +1,4 @@
-#' Run TMHMM directy on a protein sequence
+#' Run TMHMM directly on a protein sequence
 #' @inheritParams default_params_doc
 #' @return one or more topology sequences,
 #'   for example \code{c("iiiimmmmooooo", "iiiii")}
