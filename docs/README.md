@@ -146,5 +146,4 @@ sys 0m1.426s
 
 ## Links
 
-* [Source code](https://github.com/richelbilderbeek/tmhmm)
 * [Functions](functions.md)
